@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export const metadata: Metadata = generatePageMetadata({
   title: "Prețuri Dentist Câmpulung Muscel | Lista Completă | Dentologia",
   description:
-    "Lista completă de prețuri Dentologia Câmpulung Muscel: consultație 100 lei, detartraj 150 lei, aparat dentar de la 2.700 lei, coroană zirconiu de la 900 lei.",
+    "Lista completă de prețuri Dentologia Câmpulung Muscel: consultație 150 lei, detartraj 150 lei, aparat dentar de la 2.700 lei, coroană zirconiu de la 1.000 lei.",
   path: "/preturi",
 });
 

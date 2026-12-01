@@ -7,28 +7,28 @@ export const faqItems: FaqItem[] = [
   {
     question: "Cât costă un implant dentar la Dentologia în Câmpulung?",
     answer:
-      "Prețul unui implant dentar la Dentologia depinde de tipul de implant și de coroana aleasă. Coroana din zirconiu pe implant pornește de la 1.000 lei, iar coroana din zirconiu + ceramică pe implant de la 1.700 lei. Cimentarea bontului (tibase) este 100 lei. Pentru un plan de tratament personalizat și o ofertă completă, vă recomandăm o consultație de specialitate (100 lei).",
+      "La Dentologia, implantul dentar costă 2.500 lei, iar implantul premium 4.000 lei; la acesta se adaugă coroana aleasă. Coroana din zirconiu pe implant pornește de la 1.000 lei, iar coroana din zirconiu + ceramică pe implant de la 1.700 lei. Cimentarea bontului (tibase) este 100 lei. Pentru un plan de tratament personalizat și o ofertă completă, vă recomandăm o consultație de specialitate (150 lei).",
   },
   {
     question:
       "Cât costă un aparat dentar și cât durează tratamentul ortodontic?",
     answer:
-      "La Dentologia oferim mai multe tipuri de aparat dentar: aparat metalic (2.700 lei/arcadă), aparat autoligaturant (3.200 lei/arcadă), aparat autoligaturant Damon (4.500 lei/arcadă) și gutierele transparente Spark (de la 1.600 € pentru ambele arcade). Durata tratamentului ortodontic variază în general între 12 și 24 de luni, în funcție de complexitatea cazului.",
+      "La Dentologia oferim mai multe tipuri de aparat dentar: aparat metalic (2.700 lei/arcadă), aparat autoligaturant (3.200 lei/arcadă), aparat autoligaturant Damon (4.500 lei/arcadă) și gutierele transparente Spark (de la 1.900 € pentru ambele arcade). Durata tratamentului ortodontic variază în general între 12 și 24 de luni, în funcție de complexitatea cazului.",
   },
   {
     question: "Care sunt prețurile pentru detartraj și albire dentară?",
     answer:
-      "Detartrajul costă 150 lei, iar pachetul complet de profilaxie (Detartraj + Periaj + AirFlow) este 250 lei. Pentru albire dentară profesională oferim pachetul Detartraj + Periaj + AirFlow + Albire cu gutiere pentru acasă la 700 lei. Gutierele de albire separat sunt 350 lei.",
+      "Detartrajul costă 150 lei, iar pachetul complet de profilaxie (Detartraj + Periaj + AirFlow) este 300 lei. Pentru albire dentară profesională oferim pachetul Detartraj + Periaj + AirFlow + Albire cu gutiere pentru acasă la 800 lei. Gutierele de albire separat sunt 350 lei.",
   },
   {
     question: "Oferiți urgențe stomatologice în Câmpulung?",
     answer:
-      "Da, Dentologia oferă tratamente de urgență stomatologică în Câmpulung Muscel. Tratamentul de urgență costă 250 lei, iar consultația de urgență cu pansament calmant este tot 250 lei. Pentru programări rapide sunați la 0750 486 564 sau scrieți-ne pe WhatsApp.",
+      "Da, Dentologia oferă tratamente de urgență stomatologică în Câmpulung Muscel. Tratamentul de urgență costă 300 lei, iar consultația de urgență cu pansament calmant este tot 300 lei. Pentru programări rapide sunați la 0750 486 564 sau scrieți-ne pe WhatsApp.",
   },
   {
     question: "Cât costă o consultație stomatologică la Dentologia?",
     answer:
-      "O consultație de specialitate la Dentologia costă 100 lei. În cadrul consultației evaluăm starea de sănătate orală și stabilim un plan de tratament personalizat. Pentru ortodonție, consultația este tot 100 lei, iar planul de tratament cu modele de studiu este 200 lei.",
+      "O consultație de specialitate la Dentologia costă 150 lei. În cadrul consultației evaluăm starea de sănătate orală și stabilim un plan de tratament personalizat. Pentru ortodonție, consultația cu medicul specialist este tot 150 lei, iar planul de tratament cu modele de studiu este 200 lei.",
   },
   {
     question: "Ce tipuri de aparate dentare oferiți pentru copii și adulți?",
@@ -43,7 +43,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "Cât costă o coroană dentară din zirconiu?",
     answer:
-      "O coroană dentară din zirconiu monolit multistratificat costă 900 lei (sau 1.000 lei pentru varianta Dentsply Sirona). Coroana din zirconiu + ceramică costă 1.100 lei (1.500 lei Dentsply Sirona). Pentru fațete dentare, coroane sau punți Emax Ivoclar prețul este 1.800 lei/element.",
+      "O coroană dentară din zirconiu monolit multistratificat Dentsply Sirona costă 1.000 lei. Coroana din zirconiu + ceramică costă 1.100 lei (1.500 lei Dentsply Sirona). Pentru fațete dentare, coroane sau punți Emax Ivoclar prețul este 1.800 lei/element.",
   },
   {
     question: "Cum pot face o programare la dentist în Câmpulung?",

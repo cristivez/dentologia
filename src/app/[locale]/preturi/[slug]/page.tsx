@@ -134,7 +134,7 @@ export default async function PriceCategoryPage({
           />
           <p className="mt-4 text-sm text-accent">
             Prețurile sunt orientative. Planul de tratament final se stabilește
-            după consultația de specialitate (100 lei).
+            după consultația de specialitate (150 lei).
           </p>
 
           <Link

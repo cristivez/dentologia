@@ -65,7 +65,7 @@ export const servicePages: ServicePage[] = [
     h1: "Implant dentar în Câmpulung Muscel",
     title: "Implant Dentar Câmpulung Muscel | Preț și Etape | Dentologia",
     metaDescription:
-      "Implant dentar în Câmpulung Muscel la Dentologia. Consultație de specialitate 100 lei, coroană zirconiu pe implant de la 1.000 lei. Programări: 0750 486 564.",
+      "Implant dentar în Câmpulung Muscel la Dentologia. Implant de la 2.500 lei, coroană zirconiu pe implant de la 1.000 lei. Programări: 0750 486 564.",
     intro:
       "Implantul dentar este soluția cea mai apropiată de un dinte natural atunci când ați pierdut unul sau mai mulți dinți. La Dentologia, în Câmpulung Muscel, montăm implanturi dentare și realizăm coroana finală din zirconiu în cabinetul nostru, folosind aparatură modernă.",
     sections: [
@@ -75,11 +75,11 @@ export const servicePages: ServicePage[] = [
       },
       {
         heading: "Etapele tratamentului",
-        body: "Totul începe cu o consultație de specialitate (100 lei), în cadrul căreia evaluăm starea osului și stabilim planul de tratament. Urmează inserarea implantului, apoi o perioadă de vindecare (osteointegrare) de câteva luni. La final cimentăm bontul și coroana definitivă. Numărul de vizite și durata totală depind de fiecare caz în parte.",
+        body: "Totul începe cu o consultație de specialitate (150 lei), în cadrul căreia evaluăm starea osului și stabilim planul de tratament. Urmează inserarea implantului, apoi o perioadă de vindecare (osteointegrare) de câteva luni. La final cimentăm bontul și coroana definitivă. Numărul de vizite și durata totală depind de fiecare caz în parte.",
       },
       {
         heading: "Cât costă un implant dentar",
-        body: "Prețul lucrării complete depinde de tipul implantului ales, de starea osului și de coroana finală, așa că îl stabilim la consultație. Prețurile pentru partea protetică — coroana care se montează pe implant — sunt însă publice și le găsiți mai jos.",
+        body: "Implantul dentar costă 2.500 lei, iar implantul premium 4.000 lei. La acesta se adaugă partea protetică — bontul și coroana montate pe implant — ale cărei prețuri le găsiți mai jos. Dacă osul are nevoie de augmentare, de exemplu printr-un sinus lift, discutăm costul la consultație.",
       },
       {
         heading: "De ce implant și nu punte dentară",
@@ -88,6 +88,10 @@ export const servicePages: ServicePage[] = [
     ],
     priceItemNames: [
       "Consultație de specialitate",
+      "Implant dentar",
+      "Implant dentar premium",
+      "Descoperire implant",
+      "Sinus lift extern + adiție de os + membrană",
       "Element zirconiu implant",
       "Element zirconiu implant Dentsply Sirona",
       "Element zirconiu + ceramică implant",
@@ -95,12 +99,12 @@ export const servicePages: ServicePage[] = [
       "Cimentare bont (tibase) implant",
     ],
     priceNote:
-      "Prețul inserării implantului se stabilește la consultația de specialitate (100 lei), în funcție de caz. Prețurile de mai jos acoperă partea protetică — bontul și coroana montate pe implant.",
+      "Prețul final depinde de tipul implantului, de starea osului și de coroana aleasă, așa că planul complet îl stabilim la consultația de specialitate (150 lei).",
     faq: [
       {
         question: "Cât costă un implant dentar la Dentologia în Câmpulung?",
         answer:
-          "Prețul inserării implantului se stabilește la consultația de specialitate (100 lei), pentru că depinde de tipul implantului și de starea osului. Partea protetică are prețuri fixe: coroana din zirconiu pe implant pornește de la 1.000 lei, coroana din zirconiu + ceramică de la 1.700 lei, iar cimentarea bontului (tibase) este 100 lei.",
+          "Implantul dentar costă 2.500 lei, iar implantul premium 4.000 lei. La acesta se adaugă partea protetică: coroana din zirconiu pe implant pornește de la 1.000 lei, coroana din zirconiu + ceramică de la 1.700 lei, iar cimentarea bontului (tibase) este 100 lei.",
       },
       {
         question: "Doare montarea unui implant dentar?",
@@ -125,7 +129,7 @@ export const servicePages: ServicePage[] = [
     h1: "Aparat dentar în Câmpulung Muscel",
     title: "Aparat Dentar Câmpulung | Prețuri Ortodonție | Dentologia",
     metaDescription:
-      "Aparat dentar în Câmpulung Muscel: metalic 2.700 lei/arcadă, autoligaturant 3.200 lei, Damon 4.500 lei, gutiere Spark de la 1.600 €. Consultație 100 lei.",
+      "Aparat dentar în Câmpulung Muscel: metalic 2.700 lei/arcadă, autoligaturant 3.200 lei, Damon 4.500 lei, gutiere Spark de la 1.900 €. Consultație 150 lei.",
     intro:
       "Ortodonția aliniază dinții și corectează mușcătura, la copii și la adulți deopotrivă. La Dentologia oferim toate tipurile de aparat dentar — de la aparatul metalic clasic până la gutierele transparente Spark — cu prețuri afișate transparent.",
     sections: [
@@ -143,31 +147,31 @@ export const servicePages: ServicePage[] = [
       },
       {
         heading: "Ce urmează după scoaterea aparatului",
-        body: "Contenția este obligatorie: fără ea dinții tind să revină la poziția inițială. Pachetul de îndepărtare a aparatului include retainerul și gutiera de contenție (1.200 lei).",
+        body: "Contenția este obligatorie: fără ea dinții tind să revină la poziția inițială. Îndepărtarea aparatului, împreună cu retainerul sau gutiera de contenție, costă 700 lei pe arcadă.",
       },
     ],
     priceItemNames: [
-      "Consultație",
+      "Consultație medic specialist",
       "Plan de tratament + Modele de studiu",
-      "Aparat metalic",
+      "Aparat metalic fix",
       "Aparat autoligaturant",
       "Aparat autoligaturant Damon",
       "Aparat mobil",
       "Trainer",
-      "Control aparat o arcadă",
-      "Control aparat două arcade",
+      "Control aparat metalic fix",
       "Gutieră de contenție",
       "Retainer",
-      "Îndepărtare aparat + retainer + gutieră",
+      "Îndepărtare aparat + retainer / gutieră",
       "Spark 10 / ambele arcade",
       "Spark 20 / ambele arcade",
+      "Spark 35 / ambele arcade",
       "Spark Advance / ambele arcade",
     ],
     faq: [
       {
         question: "Cât costă un aparat dentar în Câmpulung?",
         answer:
-          "La Dentologia: aparat metalic 2.700 lei/arcadă, aparat autoligaturant 3.200 lei/arcadă, aparat autoligaturant Damon 4.500 lei/arcadă. Gutierele transparente Spark pornesc de la 1.600 € pentru ambele arcade. Consultația ortodontică este 100 lei, iar planul de tratament cu modele de studiu 200 lei.",
+          "La Dentologia: aparat metalic 2.700 lei/arcadă, aparat autoligaturant 3.200 lei/arcadă, aparat autoligaturant Damon 4.500 lei/arcadă. Gutierele transparente Spark pornesc de la 1.900 € pentru ambele arcade. Consultația ortodontică este 150 lei, iar planul de tratament cu modele de studiu 200 lei.",
       },
       {
         question: "De la ce vârstă se poate pune aparat dentar?",
@@ -177,7 +181,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât de des trebuie să vin la control?",
         answer:
-          "De regulă o dată la 4–8 săptămâni, în funcție de tipul aparatului. Controlul pentru o arcadă costă 110 lei, pentru două arcade 170 lei, iar pentru aparatul mobil 100 lei.",
+          "De regulă o dată la 4–8 săptămâni, în funcție de tipul aparatului. Controlul aparatului metalic fix costă 100 lei pe arcadă, iar controlul aparatului mobil 100 lei.",
       },
     ],
     relatedSlugs: ["albire-dentara", "implant-dentar"],
@@ -186,9 +190,9 @@ export const servicePages: ServicePage[] = [
   {
     slug: "albire-dentara",
     h1: "Albire dentară profesională în Câmpulung Muscel",
-    title: "Albire Dentară Câmpulung | Pachet 700 lei | Dentologia",
+    title: "Albire Dentară Câmpulung | Pachet 800 lei | Dentologia",
     metaDescription:
-      "Albire dentară profesională în Câmpulung Muscel. Pachet detartraj + periaj + AirFlow + albire cu gutiere pentru acasă: 700 lei. Gutiere de albire 350 lei.",
+      "Albire dentară profesională în Câmpulung Muscel. Pachet detartraj + periaj + AirFlow + albire cu gutiere pentru acasă: 800 lei. Gutiere de albire 350 lei.",
     intro:
       "Albirea dentară profesională îndepărtează petele acumulate în timp de la cafea, ceai, vin sau tutun și redă dinților o nuanță mai deschisă. La Dentologia lucrăm cu gutiere personalizate, realizate după amprenta dumneavoastră.",
     sections: [
@@ -198,7 +202,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         heading: "Pachetul complet",
-        body: "Recomandăm pachetul care include detartraj, periaj profesional, AirFlow și albire cu gutiere pentru acasă, la 700 lei. Dacă aveți deja o igienizare recentă, gutierele de albire se pot realiza separat, la 350 lei.",
+        body: "Recomandăm pachetul care include detartraj, periaj profesional, AirFlow și albire cu gutiere pentru acasă, la 800 lei. Dacă aveți deja o igienizare recentă, gutierele de albire se pot realiza separat, la 350 lei.",
       },
       {
         heading: "Cât rezistă rezultatul",
@@ -219,7 +223,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât costă albirea dentară în Câmpulung?",
         answer:
-          "Pachetul complet — detartraj, periaj, AirFlow și albire cu gutiere pentru acasă — costă 700 lei la Dentologia. Gutierele de albire realizate separat costă 350 lei.",
+          "Pachetul complet — detartraj, periaj, AirFlow și albire cu gutiere pentru acasă — costă 800 lei la Dentologia. Gutierele de albire realizate separat costă 350 lei.",
       },
       {
         question: "Albirea dentară slăbește smalțul?",
@@ -240,7 +244,7 @@ export const servicePages: ServicePage[] = [
     h1: "Detartraj și igienizare profesională în Câmpulung Muscel",
     title: "Detartraj Câmpulung Muscel | de la 150 lei | Dentologia",
     metaDescription:
-      "Detartraj profesional în Câmpulung Muscel: 150 lei. Pachet complet detartraj + periaj + AirFlow 250 lei. Fluorizare și sigilări. Programări: 0750 486 564.",
+      "Detartraj profesional în Câmpulung Muscel: 150 lei. Pachet complet detartraj + periaj + AirFlow 300 lei. Fluorizare și sigilări. Programări: 0750 486 564.",
     intro:
       "Detartrajul îndepărtează tartrul și placa bacteriană pe care periajul zilnic nu le mai poate curăța. Este cea mai simplă măsură de prevenție împotriva cariilor și a bolii parodontale, și o recomandăm o dată la șase luni.",
     sections: [
@@ -274,7 +278,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât costă un detartraj în Câmpulung?",
         answer:
-          "Detartrajul costă 150 lei la Dentologia. Pachetul complet de igienizare — detartraj, periaj profesional și AirFlow — costă 250 lei. Periajul profesional separat este 100 lei pentru ambele arcade, iar AirFlow-ul 100 lei.",
+          "Detartrajul costă 150 lei la Dentologia. Pachetul complet de igienizare — detartraj, periaj profesional și AirFlow — costă 300 lei. Periajul profesional separat este 100 lei pentru ambele arcade, iar AirFlow-ul 100 lei.",
       },
       {
         question: "Cât de des trebuie făcut detartrajul?",
@@ -295,7 +299,7 @@ export const servicePages: ServicePage[] = [
     h1: "Urgențe stomatologice în Câmpulung Muscel",
     title: "Urgențe Stomatologice Câmpulung Muscel | Dentologia",
     metaDescription:
-      "Urgențe stomatologice în Câmpulung Muscel. Tratament de urgență 250 lei, consultație de urgență cu pansament calmant 250 lei. Sunați: 0750 486 564.",
+      "Urgențe stomatologice în Câmpulung Muscel. Tratament de urgență 300 lei, consultație de urgență cu pansament calmant 300 lei. Sunați: 0750 486 564.",
     intro:
       "Durerea de dinți nu așteaptă. La Dentologia tratăm urgențele stomatologice în Câmpulung Muscel — durere acută, abces, dinte fracturat sau lucrare desprinsă. Sunați la 0750 486 564 și vă programăm cât putem de repede.",
     sections: [
@@ -329,7 +333,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Oferiți urgențe stomatologice în Câmpulung?",
         answer:
-          "Da. Tratamentul de urgență costă 250 lei, iar consultația de urgență cu pansament calmant este tot 250 lei. Sunați la 0750 486 564 sau scrieți-ne pe WhatsApp și vom încerca să vă preluăm în aceeași zi.",
+          "Da. Tratamentul de urgență costă 300 lei, iar consultația de urgență cu pansament calmant este tot 300 lei. Sunați la 0750 486 564 sau scrieți-ne pe WhatsApp și vom încerca să vă preluăm în aceeași zi.",
       },
       {
         question: "Ce fac dacă mă doare dintele noaptea sau în weekend?",
@@ -348,9 +352,9 @@ export const servicePages: ServicePage[] = [
   {
     slug: "coroana-zirconiu",
     h1: "Coroană dentară din zirconiu în Câmpulung Muscel",
-    title: "Coroană Zirconiu Câmpulung | de la 900 lei | Dentologia",
+    title: "Coroană Zirconiu Câmpulung | de la 1.000 lei | Dentologia",
     metaDescription:
-      "Coroană dentară din zirconiu în Câmpulung Muscel: de la 900 lei, zirconiu + ceramică 1.100 lei, metalo-ceramică 700 lei. Programări: 0750 486 564.",
+      "Coroană dentară din zirconiu în Câmpulung Muscel: de la 1.000 lei, zirconiu + ceramică 1.100 lei, metalo-ceramică 800 lei. Programări: 0750 486 564.",
     intro:
       "Coroana dentară acoperă și protejează un dinte grav deteriorat sau tratat pe canal, refăcându-i forma, rezistența și aspectul natural. La Dentologia, în Câmpulung Muscel, realizăm coroane din zirconiu monolit și stratificat, precum și din metalo-ceramică, cu prețuri afișate transparent.",
     sections: [
@@ -364,7 +368,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         heading: "Cât costă o coroană dentară",
-        body: "La Dentologia, coroana din zirconiu monolit multistratificat pornește de la 900 lei pe element, varianta Dentsply Sirona de la 1.000 lei, iar zirconiul cu ceramică de la 1.100 lei. Coroana metalo-ceramică este 700 lei, iar cimentarea coroanei 80 lei. O coroană provizorie din PMMA, purtată între ședințe, costă 100 lei.",
+        body: "La Dentologia, coroana din zirconiu monolit multistratificat Dentsply Sirona costă 1.000 lei pe element, iar zirconiul cu ceramică pornește de la 1.100 lei. Coroana metalo-ceramică este 800 lei, iar cimentarea coroanei 80 lei. O coroană provizorie din PMMA, purtată între ședințe, costă 150 lei.",
       },
       {
         heading: "Cum decurge tratamentul",
@@ -372,7 +376,6 @@ export const servicePages: ServicePage[] = [
       },
     ],
     priceItemNames: [
-      "Element zirconiu monolit multistratificat",
       "Element zirconiu monolit multistratificat Dentsply Sirona",
       "Element zirconiu + ceramică",
       "Element zirconiu + ceramică Dentsply Sirona",
@@ -384,7 +387,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât costă o coroană dentară în Câmpulung?",
         answer:
-          "La Dentologia, coroana din zirconiu pornește de la 900 lei pe element, zirconiul cu ceramică de la 1.100 lei, iar coroana metalo-ceramică 700 lei. Cimentarea coroanei este 80 lei. Prețul final depinde de numărul de dinți și de materialul ales, pe care le stabilim la consultație.",
+          "La Dentologia, coroana din zirconiu pornește de la 1.000 lei pe element, zirconiul cu ceramică de la 1.100 lei, iar coroana metalo-ceramică 800 lei. Cimentarea coroanei este 80 lei. Prețul final depinde de numărul de dinți și de materialul ales, pe care le stabilim la consultație.",
       },
       {
         question: "Cât rezistă o coroană din zirconiu?",
@@ -410,7 +413,7 @@ export const servicePages: ServicePage[] = [
     h1: "Fațete dentare în Câmpulung Muscel",
     title: "Fațete Dentare Câmpulung | Emax de la 1.800 lei | Dentologia",
     metaDescription:
-      "Fațete dentare din ceramică Emax Ivoclar în Câmpulung Muscel: 1.800 lei/element. Corectează forma și culoarea dinților din față. Consultație 100 lei.",
+      "Fațete dentare din ceramică Emax Ivoclar în Câmpulung Muscel: 1.800 lei/element. Corectează forma și culoarea dinților din față. Consultație 150 lei.",
     intro:
       "Fațetele dentare sunt lamele subțiri de ceramică aplicate pe fața vizibilă a dinților din față, care corectează forma, culoarea și micile neregularități, pentru un zâmbet armonios. La Dentologia, în Câmpulung Muscel, lucrăm cu fațete din ceramică Emax Ivoclar.",
     sections: [
@@ -424,7 +427,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         heading: "Cât costă fațetele dentare",
-        body: "La Dentologia, o fațetă din Emax Ivoclar costă 1.800 lei pe element. Numărul de fațete necesare pentru un zâmbet uniform îl stabilim împreună la consultația de specialitate (100 lei), în funcție de dinții pe care doriți să îi corectați. Pentru zona laterală oferim și inlay-uri Emax, la 800 lei.",
+        body: "La Dentologia, o fațetă din Emax Ivoclar costă 1.800 lei pe element. Numărul de fațete necesare pentru un zâmbet uniform îl stabilim împreună la consultația de specialitate (150 lei), în funcție de dinții pe care doriți să îi corectați. Pentru zona laterală oferim și inlay-uri Emax, la 800 lei.",
       },
       {
         heading: "Fațete sau albire dentară",
@@ -440,7 +443,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât costă o fațetă dentară în Câmpulung?",
         answer:
-          "La Dentologia, o fațetă din ceramică Emax Ivoclar costă 1.800 lei pe element. Numărul de fațete depinde de câți dinți doriți să corectați — îl stabilim la consultația de specialitate (100 lei).",
+          "La Dentologia, o fațetă din ceramică Emax Ivoclar costă 1.800 lei pe element. Numărul de fațete depinde de câți dinți doriți să corectați — îl stabilim la consultația de specialitate (150 lei).",
       },
       {
         question: "Fațetele dentare se strică sau se pătează?",
@@ -466,7 +469,7 @@ export const servicePages: ServicePage[] = [
     h1: "Extracție dentară și măsea de minte în Câmpulung Muscel",
     title: "Extracție Dentară Câmpulung | Măsea de Minte | Dentologia",
     metaDescription:
-      "Extracție dentară în Câmpulung Muscel: monoradiculară 150–200 lei, molar de minte 400–600 lei. Sub anestezie locală. Programări: 0750 486 564.",
+      "Extracție dentară în Câmpulung Muscel: monoradiculară 150–200 lei, molar de minte 600–800 lei. Sub anestezie locală. Programări: 0750 486 564.",
     intro:
       "Extracția dentară este ultima soluție, aleasă doar când dintele nu mai poate fi salvat prin tratament. La Dentologia, în Câmpulung Muscel, efectuăm extracții simple și extracții de măsea de minte, toate sub anestezie locală, cu prețuri transparente.",
     sections: [
@@ -480,7 +483,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         heading: "Cât costă o extracție dentară",
-        body: "La Dentologia, extracția unui dinte monoradicular costă 150–200 lei, a unui dinte pluriradicular 250–300 lei, iar extracția molarului de minte 400–600 lei, în funcție de dificultate. Incizia și drenajul unui abces costă 200 lei, iar decapușonarea 150 lei.",
+        body: "La Dentologia, extracția unui dinte monoradicular costă 150–200 lei, a unui dinte pluriradicular 250–300 lei, iar extracția molarului de minte 600–800 lei, în funcție de dificultate. Incizia și drenajul unui abces costă 200 lei, iar decapușonarea 150 lei.",
       },
       {
         heading: "După extracție",
@@ -499,7 +502,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât costă o extracție dentară în Câmpulung?",
         answer:
-          "La Dentologia, extracția unui dinte cu o rădăcină costă 150–200 lei, a unuia cu mai multe rădăcini 250–300 lei, iar extracția măselei de minte 400–600 lei, în funcție de dificultatea cazului. Consultația de specialitate este 100 lei.",
+          "La Dentologia, extracția unui dinte cu o rădăcină costă 150–200 lei, a unuia cu mai multe rădăcini 250–300 lei, iar extracția măselei de minte 600–800 lei, în funcție de dificultatea cazului. Consultația de specialitate este 150 lei.",
       },
       {
         question: "Doare extracția dentară?",
@@ -523,9 +526,9 @@ export const servicePages: ServicePage[] = [
   {
     slug: "tratament-canal",
     h1: "Tratament de canal (endodonție) în Câmpulung Muscel",
-    title: "Tratament de Canal Câmpulung | de la 250 lei | Dentologia",
+    title: "Tratament de Canal Câmpulung | de la 300 lei | Dentologia",
     metaDescription:
-      "Tratament de canal în Câmpulung Muscel cu instrumentar rotativ: de la 250 lei, pluriradicular 300–500 lei. Salvează dintele. Programări: 0750 486 564.",
+      "Tratament de canal în Câmpulung Muscel cu instrumentar rotativ: de la 300 lei, pluriradicular 400–600 lei. Salvează dintele. Programări: 0750 486 564.",
     intro:
       "Tratamentul de canal (endodontic) salvează un dinte al cărui nerv este inflamat sau infectat, oprind durerea și evitând extracția. La Dentologia, în Câmpulung Muscel, lucrăm cu instrumentar rotativ, care scurtează durata ședinței și crește precizia tratamentului.",
     sections: [
@@ -539,7 +542,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         heading: "Cât costă un tratament de canal",
-        body: "La Dentologia, tratamentul endodontic rotativ pornește de la 250 lei pentru un dinte cu o singură rădăcină și 300–500 lei pentru un dinte cu mai multe rădăcini. Retratamentul unui tratament de canal vechi costă 300 lei pentru dinții monoradiculari și 400–600 lei pentru cei pluriradiculari. Drenajul endodontic, pentru a calma o urgență, este 100 lei.",
+        body: "La Dentologia, tratamentul endodontic rotativ pornește de la 300 lei pentru un dinte cu o singură rădăcină și 400–600 lei pentru un dinte cu mai multe rădăcini. Retratamentul unui tratament de canal vechi costă 400 lei pentru dinții monoradiculari și 500–600 lei pentru cei pluriradiculari. Drenajul endodontic, pentru a calma o urgență, este 100 lei.",
       },
       {
         heading: "Ce urmează după tratamentul de canal",
@@ -558,7 +561,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât costă un tratament de canal în Câmpulung?",
         answer:
-          "La Dentologia, tratamentul de canal cu instrumentar rotativ pornește de la 250 lei pentru un dinte cu o rădăcină și 300–500 lei pentru un dinte cu mai multe rădăcini. Retratamentul unui canal vechi costă între 300 și 600 lei, în funcție de numărul de canale.",
+          "La Dentologia, tratamentul de canal cu instrumentar rotativ pornește de la 300 lei pentru un dinte cu o rădăcină și 400–600 lei pentru un dinte cu mai multe rădăcini. Retratamentul unui canal vechi costă între 400 și 600 lei, în funcție de numărul de canale.",
       },
       {
         question: "Doare tratamentul de canal?",
@@ -582,9 +585,9 @@ export const servicePages: ServicePage[] = [
   {
     slug: "proteza-dentara",
     h1: "Proteză dentară în Câmpulung Muscel",
-    title: "Proteză Dentară Câmpulung | de la 1.500 lei | Dentologia",
+    title: "Proteză Dentară Câmpulung | de la 2.300 lei | Dentologia",
     metaDescription:
-      "Proteză dentară în Câmpulung Muscel: proteză totală de la 2.000 lei, parțială de la 1.500 lei, variante flexibile 2.200 lei. Programări: 0750 486 564.",
+      "Proteză dentară în Câmpulung Muscel: proteză totală sau parțială de la 2.300 lei, variante flexibile 2.500 lei. Programări: 0750 486 564.",
     intro:
       "Proteza dentară înlocuiește mai mulți dinți lipsă sau întreaga arcadă, redând masticația, vorbirea și aspectul zâmbetului. La Dentologia, în Câmpulung Muscel, realizăm proteze totale și parțiale, atât acrilice, cât și flexibile, cu prețuri afișate transparent.",
     sections: [
@@ -598,7 +601,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         heading: "Cât costă o proteză dentară",
-        body: "La Dentologia, proteza totală acrilică costă 2.000 lei, iar cea flexibilă 2.200 lei. Proteza parțială acrilică este 1.500 lei, iar varianta flexibilă 2.200 lei. Rebazarea unei proteze existente (readaptarea la gingie) costă 250 lei.",
+        body: "La Dentologia, proteza totală acrilică costă 2.300 lei, iar cea flexibilă 2.500 lei. Proteza parțială acrilică este 2.300 lei, iar varianta flexibilă 2.500 lei. Rebazarea unei proteze existente (readaptarea la gingie) costă 300 lei.",
       },
       {
         heading: "Proteză sau implant",
@@ -616,7 +619,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât costă o proteză dentară în Câmpulung?",
         answer:
-          "La Dentologia, proteza totală acrilică costă 2.000 lei, iar cea flexibilă 2.200 lei. Proteza parțială pornește de la 1.500 lei (acrilică). Prețul final depinde de tipul protezei și de numărul de dinți de înlocuit, pe care le stabilim la consultație.",
+          "La Dentologia, proteza totală acrilică costă 2.300 lei, iar cea flexibilă 2.500 lei. Proteza parțială pornește de la 2.300 lei (acrilică). Prețul final depinde de tipul protezei și de numărul de dinți de înlocuit, pe care le stabilim la consultație.",
       },
       {
         question: "Cât rezistă o proteză dentară?",
@@ -738,7 +741,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Cât costă sigilarea și fluorizarea?",
         answer:
-          "La Dentologia, sigilarea unui dinte costă 200 lei, iar fluorizarea 150 lei pentru ambele arcade. Sunt proceduri rapide și nedureroase, care reduc mult riscul de carie la copii. Consultația de specialitate este 100 lei.",
+          "La Dentologia, sigilarea unui dinte costă 200 lei, iar fluorizarea 150 lei pentru ambele arcade. Sunt proceduri rapide și nedureroase, care reduc mult riscul de carie la copii. Consultația de specialitate este 150 lei.",
       },
       {
         question: "Cum îmi pregătesc copilul pentru vizită?",
