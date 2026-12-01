@@ -1,6 +1,10 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { servicePages, SERVICE_PAGE_SLUGS } from "../src/data/servicePages";
+import { serviceCategories } from "../src/data/services";
+
+const rowCount = (slug: string) =>
+  serviceCategories.find((c) => c.slug === slug)!.items.length;
 
 // Three themed intro cards on /servicii, above the per-service detail grid.
 const THEMED_CARDS = 3;
@@ -26,7 +30,7 @@ test.describe("Phase 3 — Homepage", () => {
     // Exactly one panel, showing only the selected category's rows.
     const panel = page.locator('[role="tabpanel"]');
     await expect(panel).toHaveCount(1);
-    await expect(panel.locator("tbody tr")).toHaveCount(2); // Consultații
+    await expect(panel.locator("tbody tr")).toHaveCount(rowCount("general"));
   });
 
   test("switching a homepage price tab swaps the table", async ({ page }) => {
@@ -38,7 +42,7 @@ test.describe("Phase 3 — Homepage", () => {
     await tablist.getByRole("tab", { name: "Ortodonție" }).click();
 
     const panel = page.locator('[role="tabpanel"]');
-    await expect(panel.locator("tbody tr")).toHaveCount(27);
+    await expect(panel.locator("tbody tr")).toHaveCount(rowCount("ortodontie"));
     await expect(panel).toContainText("Aparat autoligaturant Damon");
     await expect(
       tablist.getByRole("tab", { name: "Ortodonție" }),
