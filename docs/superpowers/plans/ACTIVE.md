@@ -60,10 +60,10 @@ invisible to the loop and quietly never gets built.
       "Block probe paths (mirrors worker.ts filter)", expression:
 
       ```
-                                  (http.request.uri.path wildcard r"/api") or (http.request.uri.path wildcard r"/api/*") or (http.request.uri.path wildcard r"/ro/api") or (http.request.uri.path wildcard r"/ro/api/*") or (http.request.uri.path wildcard r"/en/api") or (http.request.uri.path wildcard r"/en/api/*") or (http.request.uri.path wildcard r"*wlwmanifest*") or (http.request.uri.path wildcard r"*/wordpress*") or (http.request.uri.path wildcard r"*/cgi-bin*") or (http.request.uri.path wildcard r"*phpmyadmin*") or (http.request.uri.path.extension in {"phtml" "asp" "aspx" "jsp" "cgi" "pl" "ini" "sql" "bak" "old" "swp" "zip" "tar" "gz" "tgz" "rar" "7z" "log" "yml" "yaml" "cfg" "conf"}) or ((http.request.uri.path wildcard r"*/.*") and not (http.request.uri.path wildcard r"/.well-known/*"))
-                                  ```
+                                      (http.request.uri.path wildcard r"/api") or (http.request.uri.path wildcard r"/api/*") or (http.request.uri.path wildcard r"/ro/api") or (http.request.uri.path wildcard r"/ro/api/*") or (http.request.uri.path wildcard r"/en/api") or (http.request.uri.path wildcard r"/en/api/*") or (http.request.uri.path wildcard r"*wlwmanifest*") or (http.request.uri.path wildcard r"*/wordpress*") or (http.request.uri.path wildcard r"*/cgi-bin*") or (http.request.uri.path wildcard r"*phpmyadmin*") or (http.request.uri.path.extension in {"phtml" "asp" "aspx" "jsp" "cgi" "pl" "ini" "sql" "bak" "old" "swp" "zip" "tar" "gz" "tgz" "rar" "7z" "log" "yml" "yaml" "cfg" "conf"}) or ((http.request.uri.path wildcard r"*/.*") and not (http.request.uri.path wildcard r"/.well-known/*"))
+                                      ```
 
-                                  `.well-known` is excluded on purpose (certificate validation lives there).
+                                      `.well-known` is excluded on purpose (certificate validation lives there).
 
 - [x] DONE 2026-10-24: appended via the plugin:cloudflare:cloudflare-api
       connector (ruleset version 4). Verified on production: /Dockerfile,
@@ -79,8 +79,8 @@ invisible to the loop and quietly never gets built.
       PROBE_SEGMENT):
 
       ```
-                          or (http.request.uri.path wildcard r"*/dockerfile") or (http.request.uri.path wildcard r"*/dockerfile/*") or (http.request.uri.path wildcard r"*/docker-compose*") or (http.request.uri.path wildcard r"*/aws-exports.js") or (http.request.uri.path wildcard r"*/aws-exports.js/*")
-                          ```
+                              or (http.request.uri.path wildcard r"*/dockerfile") or (http.request.uri.path wildcard r"*/dockerfile/*") or (http.request.uri.path wildcard r"*/docker-compose*") or (http.request.uri.path wildcard r"*/aws-exports.js") or (http.request.uri.path wildcard r"*/aws-exports.js/*")
+                              ```
 
 - [ ] **Harden the Worker's 404 allowlist (worker.ts + src/lib/knownRoute.ts).**
       Review findings on commit 77e0586, skipped at commit time:
@@ -131,10 +131,13 @@ invisible to the loop and quietly never gets built.
       run by npm's `postdeploy`. Done when deployed, the key file serves 200
       and IndexNow accepts the sitemap URLs. Done 2026-12-17: version
       cccd0d55, key file 200, IndexNow 202 for 34 URLs.
-- [ ] **Cloudflare blocks PerplexityBot (and YouBot)** with "Your request was
-      blocked." — not from repo code; likely the zone's AI Crawl Control /
-      Block AI bots setting. Allow PerplexityBot. Needs the Cloudflare plugin
-      authorised via /mcp, or the owner in the dashboard.
+- [x] **Cloudflare blocks PerplexityBot (and YouBot).** Cause (security
+      event): managed rule "Block AI training crawlers for Bot Preference Sync
+      disallow", turned on by Security → Settings → AI Crawler and Agent access
+      policies → Training: Disallow, which names PerplexityBot. No per-crawler
+      allow exists, so Training was set to Allow on 2026-12-17 (owner's
+      choice). PerplexityBot UA now 200; spoofed GPTBot/ClaudeBot/CCBot from a
+      residential IP still 403.
 - [ ] _*Google hasn't indexed /preturi/* category pages_* ("URL is unknown to
       Google") and blog posts ("Discovered – not indexed") five months after
       launch. Resubmit the sitemap and request indexing in Search Console.
