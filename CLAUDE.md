@@ -58,7 +58,10 @@ Dental clinic website for Dentologia in Câmpulung Muscel, Romania. Multi-page N
   the Lighthouse gate (`scripts/lighthouse-gate.mjs`, npm's `predeploy` hook):
   it builds, audits the homepage, and blocks the deploy if any category falls
   below its floor. `SKIP_LIGHTHOUSE=1` bypasses it only when the drop is
-  understood and intended
+  understood and intended. After a successful deploy, npm's `postdeploy` hook
+  (`scripts/indexnow.mjs`) submits every live sitemap URL to IndexNow (Bing,
+  which feeds ChatGPT search and Copilot). The key file is
+  `public/298296e3d7b5821f533c8c972b6e3ba3.txt`; `SKIP_INDEXNOW=1` skips it
 
 ## Project Structure
 

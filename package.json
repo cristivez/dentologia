@@ -14,6 +14,7 @@
     "preview": "opennextjs-cloudflare build && wrangler dev",
     "predeploy": "node scripts/lighthouse-gate.mjs",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "postdeploy": "node scripts/indexnow.mjs",
     "sonar": "sonar-scanner",
     "prepare": "husky"
   },
