@@ -60,10 +60,10 @@ invisible to the loop and quietly never gets built.
       "Block probe paths (mirrors worker.ts filter)", expression:
 
       ```
-                                                  (http.request.uri.path wildcard r"/api") or (http.request.uri.path wildcard r"/api/*") or (http.request.uri.path wildcard r"/ro/api") or (http.request.uri.path wildcard r"/ro/api/*") or (http.request.uri.path wildcard r"/en/api") or (http.request.uri.path wildcard r"/en/api/*") or (http.request.uri.path wildcard r"*wlwmanifest*") or (http.request.uri.path wildcard r"*/wordpress*") or (http.request.uri.path wildcard r"*/cgi-bin*") or (http.request.uri.path wildcard r"*phpmyadmin*") or (http.request.uri.path.extension in {"phtml" "asp" "aspx" "jsp" "cgi" "pl" "ini" "sql" "bak" "old" "swp" "zip" "tar" "gz" "tgz" "rar" "7z" "log" "yml" "yaml" "cfg" "conf"}) or ((http.request.uri.path wildcard r"*/.*") and not (http.request.uri.path wildcard r"/.well-known/*"))
-                                                  ```
+                                                      (http.request.uri.path wildcard r"/api") or (http.request.uri.path wildcard r"/api/*") or (http.request.uri.path wildcard r"/ro/api") or (http.request.uri.path wildcard r"/ro/api/*") or (http.request.uri.path wildcard r"/en/api") or (http.request.uri.path wildcard r"/en/api/*") or (http.request.uri.path wildcard r"*wlwmanifest*") or (http.request.uri.path wildcard r"*/wordpress*") or (http.request.uri.path wildcard r"*/cgi-bin*") or (http.request.uri.path wildcard r"*phpmyadmin*") or (http.request.uri.path.extension in {"phtml" "asp" "aspx" "jsp" "cgi" "pl" "ini" "sql" "bak" "old" "swp" "zip" "tar" "gz" "tgz" "rar" "7z" "log" "yml" "yaml" "cfg" "conf"}) or ((http.request.uri.path wildcard r"*/.*") and not (http.request.uri.path wildcard r"/.well-known/*"))
+                                                      ```
 
-                                                  `.well-known` is excluded on purpose (certificate validation lives there).
+                                                      `.well-known` is excluded on purpose (certificate validation lives there).
 
 - [x] DONE 2026-10-24: appended via the plugin:cloudflare:cloudflare-api
       connector (ruleset version 4). Verified on production: /Dockerfile,
@@ -79,8 +79,8 @@ invisible to the loop and quietly never gets built.
       PROBE_SEGMENT):
 
       ```
-                                          or (http.request.uri.path wildcard r"*/dockerfile") or (http.request.uri.path wildcard r"*/dockerfile/*") or (http.request.uri.path wildcard r"*/docker-compose*") or (http.request.uri.path wildcard r"*/aws-exports.js") or (http.request.uri.path wildcard r"*/aws-exports.js/*")
-                                          ```
+                                              or (http.request.uri.path wildcard r"*/dockerfile") or (http.request.uri.path wildcard r"*/dockerfile/*") or (http.request.uri.path wildcard r"*/docker-compose*") or (http.request.uri.path wildcard r"*/aws-exports.js") or (http.request.uri.path wildcard r"*/aws-exports.js/*")
+                                              ```
 
 - [ ] **Harden the Worker's 404 allowlist (worker.ts + src/lib/knownRoute.ts).**
       Review findings on commit 77e0586, skipped at commit time:
@@ -149,8 +149,12 @@ invisible to the loop and quietly never gets built.
       the Google account), verified by the Cloudflare DNS record CNAME
       `c6af25b3ff1875b41aa3e80d18da26f1` → `verify.bing.com` (DNS only; keep
       it, Bing re-checks), sitemap submitted and accepted for processing.
-- [ ] **Get listed on medici-stomatologi.ro** — it ranks for "dentist
-      câmpulung muscel" and lists Nistor but not Dentologia. Owner action.
+- [ ] (FOUNDER) **Get listed on medici-stomatologi.ro** — it ranks for
+      "dentist câmpulung muscel" and lists Nistor but not Dentologia. Needs an
+      account first (https://www.medici-stomatologi.ro/inregistrare.php:
+      Google sign-in or email + password), ideally on the clinic's email so the
+      clinic owns the listing. Skipped 2026-12-17 by the owner; once someone is
+      logged in, the listing details can be filled from the site.
 - [ ] **Google AI Mode omits Dentologia** (17 vs 106–220 reviews for the
       clinics it names). Review volume on the Google Business Profile is the
       lever; see memory campulung-dental-local-pack.
