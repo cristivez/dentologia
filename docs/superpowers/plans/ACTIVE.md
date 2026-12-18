@@ -60,10 +60,10 @@ invisible to the loop and quietly never gets built.
       "Block probe paths (mirrors worker.ts filter)", expression:
 
       ```
-                                                      (http.request.uri.path wildcard r"/api") or (http.request.uri.path wildcard r"/api/*") or (http.request.uri.path wildcard r"/ro/api") or (http.request.uri.path wildcard r"/ro/api/*") or (http.request.uri.path wildcard r"/en/api") or (http.request.uri.path wildcard r"/en/api/*") or (http.request.uri.path wildcard r"*wlwmanifest*") or (http.request.uri.path wildcard r"*/wordpress*") or (http.request.uri.path wildcard r"*/cgi-bin*") or (http.request.uri.path wildcard r"*phpmyadmin*") or (http.request.uri.path.extension in {"phtml" "asp" "aspx" "jsp" "cgi" "pl" "ini" "sql" "bak" "old" "swp" "zip" "tar" "gz" "tgz" "rar" "7z" "log" "yml" "yaml" "cfg" "conf"}) or ((http.request.uri.path wildcard r"*/.*") and not (http.request.uri.path wildcard r"/.well-known/*"))
-                                                      ```
+                                                          (http.request.uri.path wildcard r"/api") or (http.request.uri.path wildcard r"/api/*") or (http.request.uri.path wildcard r"/ro/api") or (http.request.uri.path wildcard r"/ro/api/*") or (http.request.uri.path wildcard r"/en/api") or (http.request.uri.path wildcard r"/en/api/*") or (http.request.uri.path wildcard r"*wlwmanifest*") or (http.request.uri.path wildcard r"*/wordpress*") or (http.request.uri.path wildcard r"*/cgi-bin*") or (http.request.uri.path wildcard r"*phpmyadmin*") or (http.request.uri.path.extension in {"phtml" "asp" "aspx" "jsp" "cgi" "pl" "ini" "sql" "bak" "old" "swp" "zip" "tar" "gz" "tgz" "rar" "7z" "log" "yml" "yaml" "cfg" "conf"}) or ((http.request.uri.path wildcard r"*/.*") and not (http.request.uri.path wildcard r"/.well-known/*"))
+                                                          ```
 
-                                                      `.well-known` is excluded on purpose (certificate validation lives there).
+                                                          `.well-known` is excluded on purpose (certificate validation lives there).
 
 - [x] DONE 2026-10-24: appended via the plugin:cloudflare:cloudflare-api
       connector (ruleset version 4). Verified on production: /Dockerfile,
@@ -79,8 +79,8 @@ invisible to the loop and quietly never gets built.
       PROBE_SEGMENT):
 
       ```
-                                              or (http.request.uri.path wildcard r"*/dockerfile") or (http.request.uri.path wildcard r"*/dockerfile/*") or (http.request.uri.path wildcard r"*/docker-compose*") or (http.request.uri.path wildcard r"*/aws-exports.js") or (http.request.uri.path wildcard r"*/aws-exports.js/*")
-                                              ```
+                                                  or (http.request.uri.path wildcard r"*/dockerfile") or (http.request.uri.path wildcard r"*/dockerfile/*") or (http.request.uri.path wildcard r"*/docker-compose*") or (http.request.uri.path wildcard r"*/aws-exports.js") or (http.request.uri.path wildcard r"*/aws-exports.js/*")
+                                                  ```
 
 - [ ] **Harden the Worker's 404 allowlist (worker.ts + src/lib/knownRoute.ts).**
       Review findings on commit 77e0586, skipped at commit time:
@@ -140,10 +140,10 @@ invisible to the loop and quietly never gets built.
       residential IP still 403.
 - [ ] _*Google hasn't indexed /preturi/* category pages_* ("URL is unknown to
       Google") and blog posts ("Discovered – not indexed") five months after
-      launch. Sitemap resubmitted 2026-12-17. Request indexing
-      for the 7 /preturi/* URLs is still to do: on 2026-12-17 Google refused it
-      with "quota exceeded" (daily limit on the account); retry another day,
-      a few URLs per day.
+      launch. Sitemap resubmitted 2026-12-17. Indexing requested 2026-12-18
+      for /preturi/general, profilaxie, odontoterapie, endodontie and
+      chirurgie; Google then refused ortodontie with "quota exceeded" (daily
+      limit), so ortodontie and protetica remain: request them another day.
 - [x] **Add dentologia.ro to Bing Webmaster Tools.** Done 2026-12-17:
       added manually (not the GSC import, which would grant Bing access to
       the Google account), verified by the Cloudflare DNS record CNAME
